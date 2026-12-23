@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JAWEL FAMILY WIFI MANAGER | YoMigz Projects</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1424;color:#e5eefb;font:16px Arial,sans-serif;line-height:1.6}
+header{padding:22px max(6%,calc((100% - 1000px)/2));background:#172438;border-bottom:1px solid #29415f}
+a{color:#7dd3fc}main{max-width:1000px;margin:auto;padding:42px 22px}
+h1{color:#38bdf8;font-size:clamp(28px,5vw,42px);line-height:1.15}
+h2{color:#bae6fd;margin-top:32px}.panel{background:#14243a;border:1px solid #29415f;border-radius:14px;padding:20px;margin:18px 0}
+code{background:#071426;padding:3px 6px;border-radius:5px}li{margin:7px 0}.tag{display:inline-block;background:#164e63;padding:5px 10px;border-radius:20px;font-size:13px;margin:3px}
+footer{text-align:center;color:#94a3b8;padding:24px}
+</style>
+</head>
+<body>
+<header><strong><a href="../">YoMigz Projects</a> / ESP32 Projects</strong></header>
+<main>
+<p class="tag">ESP32 · Arduino IDE · Home networking</p>
+<h1>JAWEL FAMILY WIFI MANAGER</h1>
+<p>A family Wi-Fi hotspot and dashboard project built around an ESP32. This page preserves the project source and setup notes so they can be recovered if the board needs to be replaced or reprogrammed.</p>
+<div class="panel">
+<h2>Project dashboard</h2>
+<p><b>Live dashboard address:</b> <code>http://192.168.4.1/</code> (available only while connected to the ESP32 hotspot).</p>
+<p><b>Hotspot name:</b> JAWEL FAMILY WIFI</p>
+<p><b>Board target:</b> Classic ESP32 / ESP32 Dev Module. This sketch is not intended for ESP32-C3 without code changes.</p>
+</div>
+<h2>Included features</h2>
+<ul>
+<li>Connects the ESP32 hotspot to an existing 2.4 GHz Wi-Fi network.</li>
+<li>Displays connection status and connected devices.</li>
+<li>Allows device naming and a basic block/allow list.</li>
+<li>Provides a custom DNS domain block list, e.g. Roblox-related domains.</li>
+<li>Saves configuration data in ESP32 Preferences.</li>
+</ul>
+<h2>Download and source</h2>
+<ul>
+<li><a href="JAWEL_FAMILY_WIFI_MANAGER.ino">Open firmware source (.ino)</a></li>
+<li><a href="README.md">Read setup guide and limitations</a></li>
+</ul>
+<div class="panel">
+<h2>Important security and testing notes</h2>
+<p>The published firmware uses a placeholder hotspot password. Change <code>AP_PASS</code> to a unique password before flashing. Never publish your actual home Wi-Fi credentials.</p>
+<p>This source has not been compiled or hardware-tested during publication. DNS filtering can be bypassed by VPN/private DNS or other methods, and device deauthentication is not a strong access-control mechanism. Do not treat this prototype as a guaranteed parental-control solution.</p>
+<p><b>Note:</b> GitHub Pages displays this project documentation only. The actual Wi-Fi dashboard runs on the ESP32 itself.</p>
+</div>
+<p><a href="../">← Back to YoMigz Projects</a></p>
+</main>
+<footer>© 2026 YoMigz Projects</footer>
+</body>
+</html>
